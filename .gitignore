@@ -1,0 +1,20 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Arduino / build outputs
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Local secrets (if you create them later)
+secrets.h
+config.local.h
+.env
+
+# Third-party libraries (install separately)
+libraries/
